@@ -1,0 +1,13 @@
+{
+  "name": "Bindery",
+  "source": "https://github.com/jarynclouatre/bindery",
+  "docker_image": "vavallee/bindery:sha-adc0a1d",
+  "version": "sha-adc0a1d",
+  "repository": "https://github.com/waskevin/tnas-app-bindery",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Bindery container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
