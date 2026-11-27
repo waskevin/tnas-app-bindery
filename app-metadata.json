@@ -1,8 +1,8 @@
 {
   "name": "Bindery",
   "source": "https://github.com/jarynclouatre/bindery",
-  "docker_image": "vavallee/bindery:sha-adc0a1d",
-  "version": "sha-adc0a1d",
+  "docker_image": "vavallee/bindery:sha-f26c50f",
+  "version": "sha-f26c50f",
   "repository": "https://github.com/waskevin/tnas-app-bindery",
   "architectures": [
     "linux/amd64",

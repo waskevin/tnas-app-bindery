@@ -1,6 +1,6 @@
 services:
   bindery:
-    image: vavallee/bindery:sha-adc0a1d
+    image: vavallee/bindery:sha-f26c50f
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
