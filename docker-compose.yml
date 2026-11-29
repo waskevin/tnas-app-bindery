@@ -1,6 +1,15 @@
 services:
   bindery:
     image: vavallee/bindery:sha-f26c50f
+    user: "0:0"
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      BINDERY_LIBRARY_DIR: /books
+      BINDERY_DOWNLOAD_DIR: /downloads
+    ports:
+      - "10576:8787"
+    volumes:
+      - ./config:/config
+      - ./books:/books
+      - ./downloads:/downloads
